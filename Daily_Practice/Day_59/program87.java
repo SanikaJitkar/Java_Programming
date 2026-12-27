@@ -23,7 +23,7 @@ class Student
     }
 
 }
-class program422
+class program87
 {
     public static void main(String A[])
     {
